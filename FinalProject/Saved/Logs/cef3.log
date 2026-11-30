@@ -1,34 +1,55 @@
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
-[3884:23788:1125/174613.277:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[3884:30952:1125/174613.338:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[3884:23788:1125/174613.345:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[17704:5444:1125/174617.456:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-F66EFDA523E54E729E1169AEAC67E997 will be ignored
-[3884:23788:1125/174650.100:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
-=======
->>>>>>> Stashed changes
-[50888:53532:1126/110555.265:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[50888:18572:1126/110555.384:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[50888:53532:1126/110555.433:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[50888:31152:1126/110558.711:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[50888:31152:1126/110558.716:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[50888:31152:1126/110558.720:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[50888:31152:1126/110558.723:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[50888:21816:1126/110559.290:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[50888:21816:1126/110559.294:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[536:38788:1126/110559.569:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A8684906E977C7FD2DCA602EB03125EE will be ignored
-[22524:26280:1126/110603.078:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[22524:26280:1126/110603.084:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[50888:44484:1126/110603.231:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[22524:26280:1126/110603.738:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[22524:26280:1126/110603.739:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[22524:26280:1126/110613.077:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[22524:26280:1126/110615.407:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[22524:26280:1126/110626.755:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[22524:26280:1126/110627.772:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[50888:53532:1126/111826.359:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
-<<<<<<< Updated upstream
-=======
->>>>>>> 8d95e974d48491103f14027a089c7bf87657a45d
->>>>>>> Stashed changes
+[52728:39144:1130/170258.167:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[52728:54380:1130/170258.519:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[52728:39144:1130/170258.684:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[52728:39144:1130/170309.444:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170310.827:ERROR:device_event_log_impl.cc(196)] [17:03:10.819] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[52712:49788:1130/170311.024:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4010F5244B6F2EFD911B4F39D26A8383 will be ignored
+[30484:54848:1130/170312.283:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[30484:50676:1130/170312.328:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[30484:50676:1130/170312.329:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[30484:50676:1130/170312.329:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[52728:53424:1130/170312.677:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,5]
+[52728:39144:1130/170312.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[52728:39144:1130/170312.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[52728:39144:1130/170312.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[52728:39144:1130/170312.726:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[52728:53424:1130/170312.771:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[43700:39880:1130/170312.892:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[43700:54416:1130/170312.966:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[43700:54416:1130/170312.966:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[43700:54416:1130/170312.966:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[52728:39144:1130/170314.250:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[43700:39880:1130/170317.570:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[52728:39144:1130/170319.251:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170324.251:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170329.252:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170334.268:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170339.315:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170354.348:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170359.348:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170404.366:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170409.397:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170414.397:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170419.413:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170424.447:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170429.448:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170434.448:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/170439.469:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[43552:40736:1130/170524.184:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[52728:39144:1130/172915.505:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/173305.617:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174005.872:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174602.110:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174622.111:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174627.111:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174632.113:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174637.114:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/174737.128:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175612.214:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175617.210:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175622.210:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175627.210:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175632.211:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175654.254:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175659.506:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[52728:39144:1130/175659.896:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
