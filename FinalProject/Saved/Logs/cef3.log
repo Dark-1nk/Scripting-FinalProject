@@ -1,4 +1,8 @@
-[19236:21000:1203/134451.054:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[19236:24848:1203/134451.329:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[19236:21000:1203/134451.435:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[25588:18536:1203/134501.572:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-C90FFE04BCB86F734813469FEB92A2C0 will be ignored
+[20816:10500:1203/135539.217:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20816:12380:1203/135539.261:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[20816:10500:1203/135539.267:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[22504:15716:1203/135545.231:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-93AE0F5EBA574689EB4335E0B0B7117C will be ignored
+[20816:10500:1203/140530.522:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[20816:10500:1203/140535.526:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[20816:10500:1203/140540.527:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[20816:10500:1203/144835.254:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
