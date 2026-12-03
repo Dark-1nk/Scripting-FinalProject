@@ -1,19 +1,8 @@
-[24216:18808:1203/132954.819:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[24216:3936:1203/132954.906:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[24216:18808:1203/132954.956:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[24216:39584:1203/132959.106:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24216:39584:1203/132959.111:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24216:39584:1203/132959.115:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24216:39584:1203/132959.120:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24216:34612:1203/133002.197:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[24216:34612:1203/133002.201:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[30708:36548:1203/133002.871:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-17494FD0B62853703E51AF07C5D52E64 will be ignored
-[41428:38256:1203/133005.365:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[41428:38256:1203/133005.520:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[41428:38256:1203/133005.520:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[41428:38256:1203/133005.554:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[41428:38256:1203/133013.866:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[41428:38256:1203/133017.256:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[41428:38256:1203/133025.816:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[41428:38256:1203/133027.776:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[24216:18808:1203/133720.318:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[23644:4352:1203/164721.766:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[23644:25864:1203/164721.810:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[23644:4352:1203/164721.815:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[14220:26168:1203/164726.230:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-BE971C06495EC721477423F8CB7E0F16 will be ignored
+[23644:4352:1203/165458.659:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[23644:4352:1203/165503.659:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[23644:4352:1203/165508.660:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[23644:4352:1203/165643.785:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
