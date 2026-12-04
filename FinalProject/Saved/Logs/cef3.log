@@ -1,11 +1,23 @@
-[10556:38852:1203/171026.419:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[10556:3992:1203/171026.503:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[10556:38852:1203/171026.560:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[10556:3992:1203/171030.604:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[10556:3992:1203/171030.646:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[10556:3992:1203/171030.649:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[10556:3992:1203/171030.653:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[10556:10032:1203/171034.261:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[10556:10032:1203/171034.265:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
-[41348:29996:1203/171036.576:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-2C47AB4B329A3DF3F013DD83AC6A2FD5 will be ignored
-[10556:38852:1203/171640.444:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[10780:3416:1203/195747.239:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[10780:19924:1203/195747.408:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:18264:1203/195747.434:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[14036:25168:1203/195747.480:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:3416:1203/195747.523:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[10780:18264:1203/195752.413:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:25168:1203/195752.496:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[26540:1028:1203/195753.540:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-B431EABA7A2FA79B9A4E68CDAF23A652 will be ignored
+[22364:24492:1203/195754.872:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-C743A149C2E79E0458EDD7F31D733DC7 will be ignored
+[19004:15544:1203/195755.204:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[10780:18264:1203/195802.418:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:25168:1203/195802.514:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:17568:1203/195822.422:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:25168:1203/195822.527:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:18264:1203/202055.451:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:20488:1203/202055.453:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:18264:1203/202100.455:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:25168:1203/202100.457:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:17568:1203/202110.460:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:25168:1203/202110.475:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:18264:1203/202130.464:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[14036:25168:1203/202130.491:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[10780:3416:1203/205337.822:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
