@@ -1,23 +1,11 @@
-[10780:3416:1203/195747.239:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[10780:19924:1203/195747.408:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:18264:1203/195747.434:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[14036:25168:1203/195747.480:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:3416:1203/195747.523:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[10780:18264:1203/195752.413:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:25168:1203/195752.496:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[26540:1028:1203/195753.540:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-B431EABA7A2FA79B9A4E68CDAF23A652 will be ignored
-[22364:24492:1203/195754.872:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-C743A149C2E79E0458EDD7F31D733DC7 will be ignored
-[19004:15544:1203/195755.204:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[10780:18264:1203/195802.418:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:25168:1203/195802.514:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:17568:1203/195822.422:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:25168:1203/195822.527:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:18264:1203/202055.451:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:20488:1203/202055.453:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:18264:1203/202100.455:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:25168:1203/202100.457:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:17568:1203/202110.460:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:25168:1203/202110.475:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:18264:1203/202130.464:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[14036:25168:1203/202130.491:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
-[10780:3416:1203/205337.822:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[22376:15116:1204/101728.643:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[22376:25588:1204/101728.692:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[22376:15116:1204/101728.701:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[20204:8276:1204/101733.858:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A1F030BBB1115420601C8A6C8334698D will be ignored
+[22376:15116:1204/104443.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22376:15116:1204/104448.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22376:15116:1204/104453.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22376:15116:1204/104458.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22376:15116:1204/104503.284:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22376:15116:1204/104508.284:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22376:15116:1204/104523.286:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
