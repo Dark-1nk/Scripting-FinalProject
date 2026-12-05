@@ -1,7 +1,20 @@
-[26192:17988:1205/100554.142:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[26192:30656:1205/100554.356:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[26192:17988:1205/100554.450:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[4776:30468:1205/100602.314:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-5897B57856EAD0B38EDA00675E0104CF will be ignored
-[26192:17988:1205/101218.051:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[26192:17988:1205/101223.051:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[26192:17988:1205/101228.051:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[45012:9540:1205/183120.861:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[45012:27164:1205/183120.952:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[45012:9540:1205/183121.002:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[45012:5408:1205/183124.883:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[45012:5408:1205/183124.890:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[45012:5408:1205/183124.894:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[45012:5408:1205/183124.899:WARNING:leveldb_database.cc(141)] Unable to open C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata: IO error: C:\Users\aidan\Documents\Unreal Projects\Scripting-FinalProject\FinalProject\Saved\webcache_6613\Default\shared_proto_db\metadata/MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[45012:37868:1205/183128.799:WARNING:value_store_frontend.cc(47)] Reading ahfgeienlihckogmohjhadlkjgocpleb.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[45012:37868:1205/183128.805:WARNING:value_store_frontend.cc(47)] Reading mhjfbmdgcfjbbpaeojofohoefgiehjai.alarms from  failed: IO error: .../MANIFEST-000001: Unable to create sequential file (ChromeMethodBFE: 7::NewSequentialFile::1)
+[18808:22744:1205/183129.144:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-ED40BE8EF4B74A966BDE8235C50A8909 will be ignored
+[38784:43484:1205/183131.943:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[38784:43484:1205/183131.976:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[38784:43484:1205/183132.012:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[38784:43484:1205/183132.044:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[45012:38652:1205/183132.081:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[38784:43484:1205/183144.008:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[38784:43484:1205/183147.035:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[38784:43484:1205/183155.688:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[38784:43484:1205/183159.184:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[45012:9540:1205/183805.520:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
