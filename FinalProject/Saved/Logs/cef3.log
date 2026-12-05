@@ -1,11 +1,7 @@
-[22376:15116:1204/101728.643:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[22376:25588:1204/101728.692:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[22376:15116:1204/101728.701:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[20204:8276:1204/101733.858:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A1F030BBB1115420601C8A6C8334698D will be ignored
-[22376:15116:1204/104443.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[22376:15116:1204/104448.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[22376:15116:1204/104453.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[22376:15116:1204/104458.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[22376:15116:1204/104503.284:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[22376:15116:1204/104508.284:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[22376:15116:1204/104523.286:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26192:17988:1205/100554.142:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[26192:30656:1205/100554.356:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[26192:17988:1205/100554.450:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[4776:30468:1205/100602.314:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-5897B57856EAD0B38EDA00675E0104CF will be ignored
+[26192:17988:1205/101218.051:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26192:17988:1205/101223.051:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[26192:17988:1205/101228.051:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
