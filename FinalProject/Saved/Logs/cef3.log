@@ -1,10 +1,14 @@
-[11720:35244:1207/111855.181:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[11720:36664:1207/111855.275:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[11720:35244:1207/111855.303:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[38356:19912:1207/111902.947:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-652FE09323485B3F5D51D191A09A9B8F will be ignored
-[11720:35244:1207/113108.617:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[11720:35244:1207/113113.618:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[11720:35244:1207/113118.619:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[11720:35244:1207/113123.619:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[11720:35244:1207/113128.621:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[11720:35244:1207/124922.656:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[36928:42184:1207/181630.689:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[36928:5260:1207/181630.772:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[36928:42184:1207/181630.822:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[36928:42184:1207/181638.855:ERROR:device_event_log_impl.cc(196)] [18:16:38.678] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[16924:38916:1207/181639.104:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-A5D2752AA85070C1CCBB9A762BA16B85 will be ignored
+[43508:33080:1207/181639.309:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 11
+[36928:42184:1207/181707.260:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181712.269:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181717.300:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181805.020:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181810.024:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181830.358:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181835.360:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[36928:42184:1207/181840.364:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
