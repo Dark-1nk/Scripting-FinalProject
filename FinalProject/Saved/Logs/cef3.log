@@ -1,14 +1,10 @@
-[31852:34288:1206/215035.060:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[31852:35144:1206/215035.300:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[31852:34288:1206/215035.393:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[31852:34288:1206/215044.640:ERROR:device_event_log_impl.cc(196)] [21:50:44.639] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[9608:12632:1206/215045.645:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-63093DD9F9D7C8690235ED7FB226E749 will be ignored
-[22268:9484:1206/215046.371:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 15
-[31852:34288:1206/215502.420:ERROR:device_event_log_impl.cc(196)] [21:55:02.405] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[31852:34288:1206/215835.386:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[31852:34288:1206/225203.532:ERROR:device_event_log_impl.cc(196)] [22:52:03.308] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[31852:34288:1206/225505.983:ERROR:device_event_log_impl.cc(196)] [22:55:05.920] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[31852:34288:1206/225506.316:ERROR:device_event_log_impl.cc(196)] [22:55:05.984] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
-[31852:34288:1206/225506.316:ERROR:device_event_log_impl.cc(196)] [22:55:06.101] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[22268:9484:1206/233116.266:WARNING:spdy_session.cc(2985)] Received HEADERS for invalid stream 17
-[31852:34288:1206/235722.731:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[11720:35244:1207/111855.181:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[11720:36664:1207/111855.275:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[11720:35244:1207/111855.303:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[38356:19912:1207/111902.947:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-652FE09323485B3F5D51D191A09A9B8F will be ignored
+[11720:35244:1207/113108.617:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[11720:35244:1207/113113.618:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[11720:35244:1207/113118.619:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[11720:35244:1207/113123.619:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[11720:35244:1207/113128.621:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[11720:35244:1207/124922.656:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
